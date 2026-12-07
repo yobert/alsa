@@ -6,9 +6,9 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/yobert/alsa/alsatype"
-	"github.com/yobert/alsa/color"
-	"github.com/yobert/alsa/pcm"
+	"github.com/jancona/alsa/alsatype"
+	"github.com/jancona/alsa/color"
+	"github.com/jancona/alsa/pcm"
 )
 
 type DeviceType int

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/yobert/alsa/pcm"
+	"github.com/jancona/alsa/pcm"
 )
 
 type param uint32

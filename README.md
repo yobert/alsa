@@ -1,4 +1,6 @@
-[![](https://godoc.org/github.com/yobert/alsa?status.svg)](https://godoc.org/github.com/yobert/alsa)
+[![](https://godoc.org/github.com/jancona/alsa?status.svg)](https://godoc.org/github.com/jancona/alsa)
+
+This is a fork of [github.com/yobert/alsa](https://github.com/yobert/alsa) with its own module path, so that it can be required directly. It adds playback and capture fixes and `Device.Drain` and `Device.Drop`, which [github.com/jancona/m17](https://github.com/jancona/m17) needs.
 
 Synopsis
 --------
@@ -17,18 +19,18 @@ trying to understand all of the alsa terminology.
 For a simple example of synthesized playback, the beep command will produce
 a sine wave for a few seconds on each detected ALSA output:
 
-    go get github.com/yobert/alsa/cmd/beep
+    go get github.com/jancona/alsa/cmd/beep
     $GOPATH/beep
 
 And for recording from a microphone into a WAV file:
 
-    go get github.com/yobert/alsa/cmd/record
+    go get github.com/jancona/alsa/cmd/record
     $GOPATH/record
 
 This example does recording and playback, but it's got a really
 buggy ring buffer going on:
 
-    go get github.com/yobert/alsa/cmd/echoback
+    go get github.com/jancona/alsa/cmd/echoback
     $GOPATH/echoback
 
 Disclaimer

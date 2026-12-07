@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/yobert/alsa"
+	"github.com/jancona/alsa"
 )
 
 func main() {

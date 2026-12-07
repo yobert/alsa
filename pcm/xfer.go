@@ -1,7 +1,7 @@
 package pcm
 
 import (
-	"github.com/yobert/alsa/alsatype"
+	"github.com/jancona/alsa/alsatype"
 )
 
 type XferI struct {

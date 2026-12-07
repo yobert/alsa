@@ -3,8 +3,8 @@ package alsa
 import (
 	"fmt"
 
-	"github.com/yobert/alsa/alsatype"
-	//	"github.com/yobert/alsa/pcm/state"
+	"github.com/jancona/alsa/alsatype"
+	//	"github.com/jancona/alsa/pcm/state"
 )
 
 const (
